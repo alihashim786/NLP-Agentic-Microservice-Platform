@@ -103,8 +103,8 @@ The system is designed with **dual API protocols** (REST + gRPC), containerized 
 ### 1. Clone and Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/nlp-agentic-microservice-platform.git
-cd nlp-agentic-microservice-platform
+git clone https://github.com/alihashim786/NLP-Agentic-Microservice-Platform.git
+cd NLP-Agentic-Microservice-Platform
 pip install -r requirements.txt
 ```
 
